@@ -57,4 +57,5 @@ npm audit --audit-level=moderate
 git diff --check
 ```
 
-Stable `1.4.0` must not be tagged until all required physical-device rows pass.
+Complete and record all required physical-device rows before tagging each stable
+mobile release.
