@@ -213,11 +213,13 @@ Use Node.js 22 and npm, matching the validation workflow. From a clean checkout:
 
 ```bash
 npm ci
-npm run dev
 npm run test
 npm run build
 npm run typecheck
 ```
+
+For iterative development, run `npm run dev` separately. It watches for source
+changes and rebuilds `main.js` until you stop it with `Ctrl+C`.
 
 Release assets are the three compiled plugin files:
 
